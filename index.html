@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ELECTRON 8K GOLD EDITION PREMIUM</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Tahoma,sans-serif;background:#050816;color:#fff;overflow-x:hidden}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;background:linear-gradient(135deg,#020617,#0f172a,#1e3a8a)}
+.wrap{max-width:1200px}
+h1{font-size:4rem;color:#ffd700;text-shadow:0 0 25px #ffd700;animation:glow 2s infinite alternate}
+@keyframes glow{from{text-shadow:0 0 10px #ffd700}to{text-shadow:0 0 40px #ffd700}}
+.subtitle{font-size:1.2rem;margin:20px auto;max-width:800px}
+.btn{display:inline-block;margin:10px;padding:15px 35px;border-radius:50px;text-decoration:none;font-weight:bold}
+.btn1{background:#25D366;color:#fff}
+.btn2{background:#ffd700;color:#000}
+.section{padding:80px 20px;max-width:1200px;margin:auto}
+.title{text-align:center;color:#ffd700;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card,.package,.stat{background:rgba(255,255,255,.06);backdrop-filter:blur(12px);padding:25px;border-radius:20px;border:1px solid rgba(255,255,255,.12);transition:.4s}
+.card:hover,.package:hover,.stat:hover{transform:translateY(-10px)}
+.card i{font-size:40px;color:#ffd700;margin-bottom:15px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.stat h3{font-size:2rem;color:#ffd700}
+form{background:rgba(255,255,255,.05);padding:30px;border-radius:20px;max-width:700px;margin:auto}
+input,select,textarea{width:100%;padding:14px;margin:10px 0;border:none;border-radius:10px}
+button{width:100%;padding:15px;background:#25D366;color:#fff;border:none;border-radius:10px;font-size:18px}
+footer{text-align:center;padding:30px;background:#000}
+.float{position:fixed;bottom:20px;left:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:30px}
+#countdown{margin-top:20px;font-size:1.5rem;color:#ffd700}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<div class="wrap">
+<h1>⚽ ELECTRON 8K GOLD EDITION</h1>
+<p class="subtitle">استعد لكأس العالم 2026 بأقوى باقات الوكلاء والموزعين مع جودة فائقة وهدايا مجانية وأرباح أكبر.</p>
+<a href="#order" class="btn btn1">اطلب الآن</a>
+<a href="https://wa.me/212750825995" class="btn btn2">واتساب</a>
+<div id="countdown"></div>
+</div>
+</section>
+
+<section class="section">
+<h2 class="title">لماذا ELECTRON 8K؟</h2>
+<div class="grid">
+<div class="card"><i class="fas fa-satellite-dish"></i><h3>بث مستقر</h3></div>
+<div class="card"><i class="fas fa-tv"></i><h3>جودة 8K</h3></div>
+<div class="card"><i class="fas fa-bolt"></i><h3>تفعيل فوري</h3></div>
+<div class="card"><i class="fas fa-headset"></i><h3>دعم مباشر</h3></div>
+</div>
+</section>
+
+<section class="section">
+<h2 class="title">إحصائيات</h2>
+<div class="stats">
+<div class="stat"><h3>2000+</h3><p>مستخدم</p></div>
+<div class="stat"><h3>1000+</h3><p>هدية</p></div>
+<div class="stat"><h3>24/7</h3><p>دعم</p></div>
+<div class="stat"><h3>8K</h3><p>جودة فائقة</p></div>
+</div>
+</section>
+
+<section class="section">
+<h2 class="title">باقات الوكلاء</h2>
+<div class="grid">
+<div class="package">20 Users</div>
+<div class="package">50 Users +25 Gift</div>
+<div class="package">100 Users +50 Gift</div>
+<div class="package">250 Users +150 Gift</div>
+<div class="package">500 Users +250 Gift</div>
+<div class="package">1000 Users +500 Gift</div>
+</div>
+</section>
+
+<section class="section" id="order">
+<h2 class="title">نموذج الطلب</h2>
+<form id="f">
+<input id="name" placeholder="الاسم الكامل" required>
+<input id="phone" placeholder="رقم الهاتف" required>
+<select id="pack" required>
+<option>20 Users</option>
+<option>50 Users +25 Gift</option>
+<option>100 Users +50 Gift</option>
+<option>250 Users +150 Gift</option>
+<option>500 Users +250 Gift</option>
+<option>1000 Users +500 Gift</option>
+</select>
+<textarea id="note" placeholder="ملاحظات إضافية"></textarea>
+<button>إرسال عبر واتساب</button>
+</form>
+</section>
+
+<footer>Electron 8K Gold Edition © 2026</footer>
+
+<a class="float" href="https://wa.me/212750825995"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+const target=new Date("2026-06-11").getTime();
+setInterval(()=>{
+let d=target-new Date().getTime();
+let days=Math.floor(d/86400000);
+document.getElementById("countdown").innerHTML="⏳ متبقي "+days+" يوم";
+},1000);
+
+document.getElementById("f").onsubmit=(e)=>{
+e.preventDefault();
+let msg=`طلب جديد%0Aالاسم: ${name.value}%0Aالهاتف: ${phone.value}%0Aالباقة: ${pack.value}%0Aملاحظات: ${note.value}`;
+window.open("https://wa.me/212750825995?text="+msg);
+}
+</script>
+</body>
+</html>
